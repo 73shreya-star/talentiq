@@ -1,0 +1,28 @@
+# Secrets: never commit. Use the .env.example files as templates.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/uploads/
+
+# Node / Vite
+node_modules/
+dist/
+.vercel/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+*.log
+*.db
+
+instance/

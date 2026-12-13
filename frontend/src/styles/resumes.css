@@ -1,0 +1,205 @@
+/* Resume upload, list, and detail pages. */
+.resume-page {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 40px 20px 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.resume-page__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.resume-page__header h1 {
+  font: 700 26px/34px var(--font-heading);
+  color: var(--color-navy);
+}
+.resume-page__sub,
+.muted {
+  font: 400 14px/22px var(--font-body);
+  color: var(--color-slate-500);
+}
+.dropzone {
+  border: 2px dashed var(--color-slate-300);
+  border-radius: var(--radius-lg);
+  padding: 36px 20px;
+  background: var(--color-slate-50);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+  color: var(--color-navy);
+}
+.dropzone--active {
+  border-color: var(--color-blue-500);
+  background: var(--color-blue-50);
+}
+.dropzone__hint {
+  font-size: 13px;
+  color: var(--color-slate-500);
+}
+.resume-card {
+  background: var(--color-white);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.resume-card h2 {
+  font: 600 16px/24px var(--font-heading);
+  color: var(--color-navy);
+}
+.resume-card--row {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.resume-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.resume-list__name {
+  font: 600 16px/24px var(--font-heading);
+  color: var(--color-navy);
+}
+.resume-list__meta {
+  font: 400 13px/20px var(--font-body);
+  color: var(--color-slate-500);
+}
+.resume-list__count {
+  font: 600 13px/20px var(--font-body);
+  color: var(--color-success-text);
+  background: var(--color-success-bg);
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+}
+.file-list,
+.result-list,
+.detail-list {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font: 400 14px/22px var(--font-body);
+}
+.file-list {
+  list-style: none;
+  padding-left: 0;
+}
+.file-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.result {
+  font: 400 14px/22px var(--font-body);
+}
+.result--ready { color: var(--color-success-text); }
+.result--failed,
+.result--error { color: var(--color-danger-text); }
+.link-button {
+  background: none;
+  border: 0;
+  color: var(--color-blue);
+  font: 600 13px/18px var(--font-body);
+  cursor: pointer;
+  margin-left: auto;
+}
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Job matching and results */
+.textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--color-slate-300);
+  border-radius: var(--radius-sm);
+  font: 400 15px/24px var(--font-body);
+  color: var(--color-slate-900);
+  resize: vertical;
+}
+.textarea:focus {
+  outline: 2px solid var(--color-blue-500);
+  outline-offset: 1px;
+}
+.chip-list {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  vertical-align: middle;
+}
+.check-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font: 400 15px/24px var(--font-body);
+}
+.result-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.result-head__text {
+  flex: 1;
+}
+.result-head h2 {
+  font: 600 18px/26px var(--font-heading);
+  color: var(--color-navy);
+}
+.rank {
+  font: 700 14px/20px var(--font-mono);
+  color: var(--color-slate-500);
+}
+.score-badge {
+  font: 700 22px/28px var(--font-heading);
+  color: var(--color-navy);
+  background: var(--color-blue-100);
+  border-radius: var(--radius-md);
+  padding: 8px 14px;
+}
+.score-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font: 500 14px/20px var(--font-body);
+  color: var(--color-slate-900);
+}
+details summary {
+  cursor: pointer;
+  font: 600 14px/20px var(--font-body);
+  color: var(--color-blue);
+}
+.results-title {
+  font: 700 22px/30px var(--font-heading);
+  color: var(--color-navy);
+}
+
+.resume-card__side {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.status-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
