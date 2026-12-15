@@ -4,26 +4,9 @@
 
 > **Status:** local portfolio project. It runs on the developer's computer and is **not deployed**.
 
-## Contents
-
-1. [The problem](#1-the-problem)
-2. [Key features](#2-key-features)
-   - [Recruiter (HR) portal](#21-recruiter-hr-portal)
-   - [Job seeker (candidate) portal](#22-job-seeker-candidate-portal)
-3. [Screenshots](#3-screenshots)
-4. [Technology stack](#4-technology-stack)
-5. [System architecture](#5-system-architecture)
-6. [Resume screening workflow](#6-resume-screening-workflow)
-7. [Screening score methodology](#7-screening-score-methodology)
-8. [Installation and setup (Windows)](#8-installation-and-setup-windows)
-9. [Limitations](#9-limitations)
-10. [Future improvements](#10-future-improvements)
-11. [Skills demonstrated](#11-skills-demonstrated)
-12. [Author](#12-author)
-
 ---
 
-## 1. The problem
+## The problem
 
 - **Recruiters** read many resumes for one role. This is slow and inconsistent.
 - **Job seekers** rarely know how well their resume fits a specific job, or which skills to add.
@@ -32,9 +15,9 @@ TalentIQ compares resumes with a job description and explains each score, so a p
 
 ---
 
-## 2. Key features
+## Key features
 
-### 2.1 Recruiter (HR) portal
+### Recruiter (HR) portal
 
 | Feature | What it does |
 |---|---|
@@ -46,7 +29,7 @@ TalentIQ compares resumes with a job description and explains each score, so a p
 | **Shortlisting** | Mark candidates as *Shortlist*, *In review*, or *Not selected* |
 | **Reports and history** | Download a PDF report, and reopen past screenings |
 
-### 2.2 Job seeker (candidate) portal
+### Job seeker (candidate) portal
 
 | Feature | What it does |
 |---|---|
@@ -58,7 +41,7 @@ TalentIQ compares resumes with a job description and explains each score, so a p
 
 ---
 
-## 3. Screenshots
+## Screenshots
 
 > Add the images to a `docs/screenshots/` folder in the repository before publishing. Until then, these links will appear broken.
 
@@ -74,7 +57,7 @@ TalentIQ compares resumes with a job description and explains each score, so a p
 
 ---
 
-## 4. Technology stack
+## Technology stack
 
 | Layer | Technologies |
 |---|---|
@@ -88,7 +71,7 @@ TalentIQ compares resumes with a job description and explains each score, so a p
 
 ---
 
-## 5. System architecture
+## System architecture
 
 ```
 ┌──────────────────┐   HTTP / JSON    ┌─────────────────────────┐
@@ -108,7 +91,7 @@ TalentIQ compares resumes with a job description and explains each score, so a p
                                      └──────────────────────┘
 ```
 
-### 5.1 Code layout
+**Code layout**
 
 - `backend/app/routes/`: web endpoints for authentication, resumes, jobs, and history
 - `backend/app/services/`: parsing, job analysis, scoring, ranking, semantic similarity, reports
@@ -117,7 +100,7 @@ TalentIQ compares resumes with a job description and explains each score, so a p
 
 ---
 
-## 6. Resume screening workflow
+## Resume screening workflow
 
 1. **Upload.** Each file is checked for type, size (10 MB maximum), and real file content, then stored under a random name.
 2. **Read.** Text is extracted from the PDF or DOCX. If a PDF has almost no selectable text, the first 5 pages are read with OCR.
@@ -130,7 +113,7 @@ TalentIQ compares resumes with a job description and explains each score, so a p
 
 ---
 
-## 7. Screening score methodology
+## Screening score methodology
 
 Each part is scored from 0 to 100 and multiplied by its weight.
 
@@ -152,13 +135,11 @@ Keyword overlap is shown for information only and is not part of the score. Ties
 
 ---
 
-## 8. Installation and setup (Windows)
+## Installation and setup (Windows)
 
 Requirements: **Python 3.14** and **Node.js 24** were used for testing.
 
-### 8.1 Backend
-
-Run these in Command Prompt:
+**1. Backend** (in Command Prompt)
 
 ```
 cd backend
@@ -174,9 +155,7 @@ Keep this window open. The API runs at `http://127.0.0.1:5000`.
 
 > The `set` command lasts only for that window. In a new window, run `.venv\Scripts\activate` and `set DATABASE_URL=sqlite:///dev.db` again before `python run.py`.
 
-### 8.2 Frontend
-
-Run these in a second Command Prompt:
+**2. Frontend** (in a second Command Prompt)
 
 ```
 cd frontend
@@ -186,25 +165,23 @@ npm run dev
 
 Open `http://localhost:5173`.
 
-### 8.3 Optional features
+**Optional**
 
 - **Scanned PDFs:** install Tesseract OCR from the UB Mannheim builds (github.com/UB-Mannheim/tesseract/wiki) into the default folder `C:\Program Files\Tesseract-OCR`.
 - **Semantic similarity:** the first run downloads the model (about 90 MB). To turn it off, run `set SEMANTIC_ENABLED=0` before `python run.py`.
 
-### 8.4 Running the tests
+**Tests**
 
 ```
 cd backend
 python -m pytest -q
 ```
 
-### 8.5 Resetting local data
-
 **Reset local data:** `python reset_demo_data.py` (asks you to type `YES`).
 
 ---
 
-## 9. Limitations
+## Limitations
 
 - **Rule-based screening.** Skills come from a fixed list of 98, so a skill outside the list isn't detected.
 - **Scanned files.** OCR accuracy depends on the scan quality, and only the first 5 pages are read.
@@ -217,7 +194,7 @@ python -m pytest -q
 
 ---
 
-## 10. Future improvements
+## Future improvements
 
 These are planned, not built:
 
@@ -230,7 +207,7 @@ These are planned, not built:
 
 ---
 
-## 11. Skills demonstrated
+## Skills demonstrated
 
 - **Full-stack development:** a React single-page application connected to a Flask REST API
 - **API design:** authenticated routes, consistent error responses, and role-based access
@@ -244,6 +221,6 @@ These are planned, not built:
 
 ---
 
-## 12. Author
+## Author
 
 Built by **Shreya**, BTech IT student.
