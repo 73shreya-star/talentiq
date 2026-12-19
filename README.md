@@ -60,8 +60,6 @@ TalentIQ compares resumes with a job description and explains each score, so a p
 
 ## 3. Screenshots
 
-> Add the images to a `docs/screenshots/` folder in the repository before publishing. Until then, these links will appear broken.
-
 | Landing page | Recruiter dashboard |
 |---|---|
 | ![Landing page](docs/screenshots/landing.png) | ![Recruiter dashboard](docs/screenshots/hr-dashboard.png) |
