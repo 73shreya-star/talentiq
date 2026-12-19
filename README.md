@@ -56,7 +56,6 @@ TalentIQ compares resumes with a job description and explains each score, so a p
 | **History** | Reopen past analyses, or download them as PDFs |
 | **Privacy** | You can see only your own resumes and analyses |
 
-[Watch the TalentIQ demo](docs/TalentIQ-demo-final.mp4)
 ---
 
 ## 3. Screenshots
