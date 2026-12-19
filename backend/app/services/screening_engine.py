@@ -185,8 +185,8 @@ def match_resume(parsed: dict, requirements: dict, job_text: str = "") -> dict:
                     "shared across the others. The overall score is the sum of score × weight.",
         },
         "not_run": [
-            "Semantic similarity (not built yet)",
-            "AI summary and written suggestions (not built yet)",
+            "AI resume analyzer (not built yet)",
+            "AI-generated resume summary (not built yet)",
         ],
         "decision_note": "This score supports review. It is not an automatic hiring decision.",
     }
