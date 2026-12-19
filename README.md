@@ -67,7 +67,7 @@ TalentIQ compares resumes with a job description and explains each score, so a p
 | Ranked results and comparison | Candidate analysis |
 |---|---|
 | ![Ranked results]
-![Ranked results preview](docs/screenshots/results-preview.gif)(docs/screenshots/hr-results.png) | ![Candidate analysis](docs/screenshots/candidate-analysis.png) |
+[Ranked results preview](docs/screenshots/results-preview.gif)(docs/screenshots/hr-results.png) | ![Candidate analysis](docs/screenshots/candidate-analysis.png) |
 
 *The preview cards on the landing page use labelled sample data for illustration. All results inside the app come from the backend.*
 
